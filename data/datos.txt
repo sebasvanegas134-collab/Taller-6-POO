@@ -1,0 +1,66 @@
+{
+    "Peashooter": {
+        "variantes": [
+            {
+                "nombre": "Lanzaguisantes",
+                "vida": 125,
+                "daño": 35,
+                "velocidad": 7.5,
+                "tipo_disparo": "Explosivo de área",
+                "equipadas": [
+                    0,
+                    2,
+                    4
+                ]
+            }
+        ]
+    },
+    "Chomper": {
+        "variantes": [
+            {
+                "nombre": "Planta Carnívora",
+                "vida": 175,
+                "daño": 75,
+                "velocidad": 7.8,
+                "tipo_disparo": "Mordisco cuerpo a cuerpo",
+                "equipadas": [
+                    6,
+                    8,
+                    10
+                ]
+            }
+        ]
+    },
+    "Sunflower": {
+        "variantes": [
+            {
+                "nombre": "Girasol",
+                "vida": 110,
+                "daño": 12,
+                "velocidad": 8.0,
+                "tipo_disparo": "Pulso solar automático",
+                "equipadas": [
+                    12,
+                    14,
+                    16
+                ]
+            }
+        ]
+    },
+    "Cactus": {
+        "variantes": [
+            {
+                "nombre": "Cactus",
+                "vida": 125,
+                "daño": 32,
+                "velocidad": 6.8,
+                "tipo_disparo": "Disparo de precisión",
+                "equipadas": [
+                    18,
+                    20,
+                    22
+                ]
+            }
+        ]
+    }
+}
